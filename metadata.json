@@ -1,0 +1,6 @@
+{
+  "name": "Falak Nusantara — Kalender Hijriyah Abadi & Jadwal Sholat",
+  "description": "Aplikasi kalender Hijriyah abadi lengkap dengan hari pasaran Jawa, jadwal waktu sholat presisi sesuai koordinat GPS, arah kiblat, dan pengaturan selisih tanggal Hijriyah.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
